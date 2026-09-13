@@ -1,5 +1,3 @@
-# squares={1: 1,3: 9,5: 25}
-# for key in squares:
-#     value=squares[key] #  value = squares[1]
-#     print(f"{key}->{value}")
-
+number = [1,2,3,4,5]
+val = {value: value**2 for value in number}
+print(val)
